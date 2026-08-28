@@ -7,10 +7,15 @@ Master's thesis, MSc Social Data Science, University of Copenhagen (2026).
 ## Repository Structure
 
 ├── datasets/ 
+
 ├── notebooks/       # Analysis notebooks (embedding, clustering, evaluation)
+
 ├── src/             # Pipeline scripts
+
 ├── results/         # Cluster outputs, figures, evaluation metrics
+
 ├── thesis/          # Full thesis PDF (English)
+
 └── README.md
 
 ## Overview
