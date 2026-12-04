@@ -32,6 +32,7 @@ This project investigates how individuals with bipolar disorder narrate their li
 - Corpus size: ~1.27M raw utterances → ~933K after preprocessing → ~639K classified as self-narration
 - **Note**: Raw Reddit data is not included in this repository for privacy reasons. 
   See `Ethics & Privacy` below.
+- Download path: see dataset_from_convokit.ipynb in file notebooks.
 
 ## Methods
 
