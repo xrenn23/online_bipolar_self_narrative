@@ -59,4 +59,4 @@ pip install -r requirements.txt
 
 ## Thesis
 
-Full thesis PDF: [link or path in this repo]
+Full thesis PDF in the file
